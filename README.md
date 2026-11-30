@@ -38,3 +38,7 @@ This project strengthened my practical skills in Excel data cleaning, data analy
 
 ## Project File
 The Excel workbook containing the analysis and dashboard is available in this repository.
+
+## Dashboard Preview
+
+![Brew & Bite Café Dashboard](brew-bite-dashboard.png.png)
